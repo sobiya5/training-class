@@ -1,0 +1,10 @@
+package sample;
+
+public class student2 {
+public static void main(String[]args) {
+	studentResults results = new studentResults ();
+			results.acceptData();
+	         results.DisplayData();
+	         
+}
+}

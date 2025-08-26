@@ -1,0 +1,25 @@
+package ok;
+
+import java.sql.DriverManager;
+import java.sql.PreparedStatement;
+import java.sql.Connection;
+import java.sql.SQLException;
+import oracle.jdbc.OracleDriver;
+
+public class TestDatabase {
+public static void main(String[] args)throws SQLException {
+	DriverManager.registerDriver(new oracle.jdbc.OracleDriver());
+	String url = "jdbc:oracle:thin:@ 10.33.62.32:1521:xe";
+	Connection conn=DriverManager.getConnection(url,"sobiya","5556");
+	System.out.println("connected");
+
+	String qry ="insert into customer values(?,?)";
+	PreparedStatement prt = conn.prepareStatement(qry);
+	prt.setInt(1,10);
+	prt.setString(2,"sutherland");
+	System.out.println("inserted row"+prt.executeUpdate());
+}
+
+
+
+}

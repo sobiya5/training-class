@@ -1,0 +1,8 @@
+package sample;
+
+public class ArithmeticImp1 {
+	public static void main(String[]args) {
+		Arithmetic ath = (x,y)
+	}
+
+}

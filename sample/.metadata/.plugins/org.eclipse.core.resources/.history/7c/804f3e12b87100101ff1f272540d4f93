@@ -1,0 +1,16 @@
+package sample;
+
+import java.util.HashMap;
+
+public class HashMapExample {
+	public static void main(String[]args) {
+		HashMap<String,Integer> data = new HashMap<String,Integer>();
+		data.put("java", 4567);
+		data.put("java", 4567);
+		data.put("java", 4567);
+		data.put("java", 4567);
+		System.out.println(data);
+	}
+	
+
+}

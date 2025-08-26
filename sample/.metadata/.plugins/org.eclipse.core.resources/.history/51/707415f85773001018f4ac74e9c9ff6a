@@ -1,0 +1,10 @@
+package com.sutherland.entity;
+
+@Entity
+
+public class Employee {
+	@Id
+	private int empId;
+	@Cloumn(length= 40)
+
+}

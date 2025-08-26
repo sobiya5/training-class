@@ -1,0 +1,17 @@
+package com.sutherland.library.service;
+
+import java.util.List;
+
+import com.sutherland.library.entity.Book;
+import com.sutherland.library.exceptions.BookIdAlreadyExistsException;
+
+public interface BookService {
+	void addBook1(Book book) throws BookIdAlreadyExistsException;
+	List<Book> getAllBooks1();
+	Book getBookById1(int bookId);
+	void updateBook1(Book book);
+	void deleteBook1(int bookId);
+	List<Book> findByAuthor(String author);
+	List<Book> findByTitleLike(String Title);
+}
+

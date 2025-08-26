@@ -1,0 +1,64 @@
+package ok;
+
+import java.util.Scanner;
+
+enum MonthEnum {
+    JANUARY, 
+    FEBRUARY, 
+    MARCH, 
+    APRIL, 
+    MAY, 
+    JUNE, 
+    JULY, 
+    AUGUST, 
+    SEPTEMBER, 
+    OCTOBER, 
+    NOVEMBER, 
+    DECEMBER
+}
+
+public class Monthss {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter number of days: ");
+        int inputDays = sc.nextInt();
+
+        System.out.println("Months with " + inputDays + " days:");
+
+        boolean found = false;
+        for (MonthEnum month : MonthEnum.values()) {
+            int days = 0;
+            switch (month) {
+                case JANUARY:
+                case MARCH:
+                case MAY:
+                case JULY:
+                case AUGUST:
+                case OCTOBER:
+                case DECEMBER:
+                    days = 31;
+                    break;
+                case APRIL:
+                case JUNE:
+                case SEPTEMBER:
+                case NOVEMBER:
+                    days = 30;
+                    break;
+                case FEBRUARY:
+                    days = 28; // No leap year handling here
+                    break;
+            }
+
+            if (days == inputDays) {
+                System.out.println(month);
+                found = true;
+            }
+        }
+
+        if (!found) {
+            System.out.println("No months with " + inputDays + " days.");
+        }
+
+        System.out.println("Program executed successfully.");
+    }
+}

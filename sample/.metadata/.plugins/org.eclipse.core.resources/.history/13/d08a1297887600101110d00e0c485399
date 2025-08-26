@@ -1,0 +1,7 @@
+public class test{
+    public static void main(String[] args){
+        shape shape1 = new shape (11,5, 9);
+        shape1 . display();
+
+    }
+}

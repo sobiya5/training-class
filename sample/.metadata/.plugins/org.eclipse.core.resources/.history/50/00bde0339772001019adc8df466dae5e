@@ -1,0 +1,19 @@
+package ok;
+
+import java.sql.OracleDriver;
+import java.sql.DriverManager;
+import java.sql.SQLException;
+
+public class TestDatabase {
+public static void main(String[] args)throws SQLException {
+	DriverManager.registerDriver(newOracleDriver());
+	String url = "jdbc.oracle:thin:@localhost:1521:xe";
+	DriverManager.getConnection(url,"sobiya","5556");
+	System.out.println("connected");
+
+	
+}
+
+
+
+}

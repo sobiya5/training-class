@@ -1,0 +1,12 @@
+package sample;
+import java.util.ArrayList;
+import java.util.scanner;
+
+public class student2 {
+	public static void main(String[] args) {
+		ArrayList<student> studentlist	= new ArrayList<student>();
+		
+		stdList(new Student(regno,name,sub1,))
+}
+	
+}

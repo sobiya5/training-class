@@ -1,0 +1,12 @@
+package sample;
+import java util.ArrayList;
+import java.util.scanner;
+
+public class student2 {
+public static void main(String[]args) {
+	student2Results results = new student2Results ();
+			results.acceptData();
+	         results.DisplayData();
+	         
+}
+}

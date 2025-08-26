@@ -1,0 +1,21 @@
+package sample;
+
+import java.util.HashMap;
+import java.util.Set;
+import java.util.Map;
+import java.util.Iterator;
+
+public class BookExample {
+	public static void main(String[]args) {
+		Map<Integer,Book> BookMap = new HashMap<>();
+		BookMap.put(4567,"java");
+		BookMap.put( 45567,"sutherlan");
+		BookMap.put( 45567"generala");
+		System.out.println(BookMap);
+		for(Map.Entry<Integer,Book> entry:BookMap.entrySet()) {
+		System.out.println("Book" + entry.getKey()+"details:") ;
+		entry.getValue().display();
+	}
+	
+	}
+}

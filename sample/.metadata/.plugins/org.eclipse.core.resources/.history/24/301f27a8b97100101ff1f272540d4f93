@@ -1,0 +1,21 @@
+package sample;
+
+import java.util.HashMap;
+import java.util.Set;
+
+public class HashMapExample {
+	public static void main(String[]args) {
+		HashMap<String,Integer> data = new HashMap<String,Integer>();
+		data.put("java", 4567);
+		data.put("sutherlan", 45567);
+		data.put("generala", 456557);
+		data.put("jyaa",14567);
+		System.out.println(data);
+		Set<Entry<String,Integer>>set = data.entrySet();
+		Iterator<Entry<String,Integer>> itr = set.iterator();
+		while(itr.hasNext())
+		System.out.println(itr.next());
+	}
+	
+
+}

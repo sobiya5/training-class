@@ -1,0 +1,28 @@
+package sample;
+
+import java.util.ArrayList;
+import java.util.Collection;
+import java.util.TreeSet;
+
+public class TreeSetExample {
+
+public static void main(String[]agrs) {
+	TreeSet set = new TreeSet();
+	set.add("hershey");
+	set.add("shey");
+	
+	set.add("abcd");
+	set.add("java");
+	System.out.println(set);
+
+	TreeSet<Employee> empset= new TreeSet<Employee>();
+	empset.add(new Employee(302,"react",7000));
+	empset.add(new Employee(102,"act",70000));
+	empset.add(new Employee(902,"act",1000));
+	
+	for(Employee emp : empset)
+		System.out.println(emp.getCode()+emp.getEmpname());
+	
+	}
+}
+}

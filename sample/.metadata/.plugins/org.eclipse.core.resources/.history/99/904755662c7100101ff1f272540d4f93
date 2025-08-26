@@ -1,0 +1,39 @@
+package sample;
+
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.TreeSet;
+
+public class TreeSetExample {
+
+public static void main(String[]agrs) {
+	TreeSet set = new TreeSet();
+	set.add("hershey");
+	set.add("shey");
+	
+	set.add("abcd");
+	set.add("java");
+	System.out.println(set);
+
+	//TreeSet<Employee> empset= new TreeSet<Employee>();
+	//empset.add(new Employee(302,"react",7000));
+	//empset.add(new Employee(102,"act",70000));
+	//empset.add(new Employee(902,"act",1000));
+	ArrayList<Employee> emplist= new ArrayList<Employee>();
+	emplist.add(new Employee(302,"react",7000));
+	emplist.add(new Employee(102,"act",70000));
+	emplist.add(new Employee(902,"act",1000));
+	Collections.sort(emplist);
+	for(Employee emp : emplist)
+	System.out.println(emplist);
+	System.out.println();
+	Collections.sort(emplist,(emp1,emp2)->{
+		return emp1.getEmpname().compareTo(emp2.getEmpname());
+		Collections.sort(emplist,(emp1,emp2)->{
+			return (int)emp1.getSalary()- emp1.getSalary());
+	});
+	for(Employee emp : emplist)
+		
+		System.out.println(emp.getEmpname()+" "+ emp.getSalary());
+}
+}

@@ -1,0 +1,22 @@
+package crore;
+class shape{
+    protected double length;
+    protected double breadth;
+    protected double radius;
+ public Shape (double length, double breadth){
+      this.length = length;
+      this.breadth = breadth;
+      }
+    void display(){
+        System.out.println("Length :" + length);
+        System.out.println("Breadth:"+ breadth);
+        System.out.println("Radius:" + radius);
+    }
+}
+public class HelloJava{
+    public static void main(String[] args){
+        Shape shape1 = new Shape (11.7,5.8, 9.9);
+        shape1.display();
+
+    }
+}
